@@ -209,3 +209,4 @@ C:\Users\deniz\Desktop\Bootstrap\Bootstrap-Kurulum\Personelkayit\PersonelProje\o
 C:\Users\deniz\Desktop\Bootstrap\Bootstrap-Kurulum\Personelkayit\PersonelProje\obj\Debug\net10.0\PersonelProje.pdb
 C:\Users\deniz\Desktop\Bootstrap\Bootstrap-Kurulum\Personelkayit\PersonelProje\obj\Debug\net10.0\PersonelProje.genruntimeconfig.cache
 C:\Users\deniz\Desktop\Bootstrap\Bootstrap-Kurulum\Personelkayit\PersonelProje\obj\Debug\net10.0\ref\PersonelProje.dll
+C:\Users\deniz\Desktop\Bootstrap\Bootstrap-Kurulum\Personelkayit\PersonelProje\obj\Debug\net10.0\PersonelProje.sourcelink.json
